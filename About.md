@@ -1,0 +1,1 @@
+In this mini project I will be doing some basic configs using Terraform and AWS
